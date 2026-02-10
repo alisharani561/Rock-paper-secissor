@@ -1,0 +1,51 @@
+</html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-Paper-Secissor</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+
+<body>
+    <section class="game">
+        <div class="title">Rock-Paper-Secissor</div>
+        <div class="score">
+            <div class="playerScore">
+                <h2 class="head">player</h2>
+                <p class="p-count count">0</p>
+            </div>
+            <div class="computerScore">
+                <h2>Computer</h2>
+                <p class="c-count count">0</p>
+            </div>
+        </div>
+        <div class="move">choose your move</div>
+        <div class="movesleft">movesleft:10</div>
+        <div class="options">
+            <button class="rock">rock</button>
+            <button class="paper">paper</button>
+            <button class="scissors">scissors</button>
+        </div>
+        <div class="result"></div>
+        <button class="reload">restart</button>
+    </section>
+    <div class="entry_player">
+        <h2 class="player_entry_form">Fill this form</h2>
+        <div class="input_player1">
+            <label for="" class="player1">Player </label>
+            <input type="text" class="input_palyer_name" id="input1" placeholder="">
+        </div>
+        <div class="submit-btn-div">
+            <button class="submit_button" onclick="storeInput()">Submit</button>
+        </div>
+        <button class="cross-btn">❌</button>
+        <div class="hidden">
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+
+</html>
